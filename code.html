@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mathis Beaubrun | Portfolio &amp; CV</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#474746",
+                        "on-background": "#1a1c1c",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-dim": "#dadada",
+                        "surface": "#f9f9f9",
+                        "outline-variant": "#c4c7c7",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#858383",
+                        "primary": "#000000",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#747878",
+                        "on-primary-fixed": "#1c1b1b",
+                        "on-surface-variant": "#444748",
+                        "secondary-container": "#e4e2e2",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1a1c1c",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary": "#5e5e5e",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-secondary-container": "#646464",
+                        "primary-fixed": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-tertiary-container": "#848484",
+                        "surface-tint": "#5f5e5e",
+                        "surface-bright": "#f9f9f9",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9f9",
+                        "inverse-on-surface": "#f1f1f1",
+                        "inverse-primary": "#c8c6c5",
+                        "surface-container": "#eeeeee",
+                        "tertiary": "#000000",
+                        "on-secondary-fixed-variant": "#474747",
+                        "primary-container": "#1c1b1b",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed": "#e4e2e2",
+                        "tertiary-container": "#1b1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "stack-sm": "12px",
+                        "gutter-grid": "24px",
+                        "margin-page": "40mm",
+                        "stack-md": "24px",
+                        "stack-xl": "80px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "display-xl": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "caption": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["14px", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "label-caps": ["12px", {"lineHeight": "1.4", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "caption": ["11px", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        @media print {
+            body { background: white; }
+            .no-print { display: none; }
+            .a4-container { margin: 0; box-shadow: none; width: 210mm; min-height: 297mm; }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .page-break { page-break-after: always; }
+        .grid-debug { background-image: linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px); background-size: calc(100% / 12) 100%; }
+    </style>
+</head>
+<body class="bg-surface-container-low font-body-md text-on-background">
+<!-- Top AppBar (Mobile/Desktop Shell) -->
+<header class="bg-surface dark:bg-surface border-b-[0.5pt] border-primary docked full-width top-0 sticky z-50 no-print">
+<div class="flex justify-between items-center w-full px-4 md:px-[40mm] py-6 max-w-[1200px] mx-auto">
+<h1 class="font-headline-lg text-headline-lg tracking-tighter uppercase text-primary dark:text-primary">Mathis Beaubrun</h1>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md cursor-pointer active:opacity-70" href="#">Experience</a>
+<a class="text-secondary hover:text-primary transition-colors font-body-md text-body-md cursor-pointer active:opacity-70" href="#">Education</a>
+<a class="text-secondary hover:text-primary transition-colors font-body-md text-body-md cursor-pointer active:opacity-70" href="#">Projects</a>
+<a class="text-secondary hover:text-primary transition-colors font-body-md text-body-md cursor-pointer active:opacity-70" href="#">Skills</a>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps uppercase tracking-wider hover:opacity-90 transition-all">Download CV</button>
+</nav>
+<div class="flex md:hidden gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+<span class="material-symbols-outlined text-primary" data-icon="menu">menu</span>
+</div>
+</div>
+</header>
+<!-- Main A4 Canvas -->
+<main class="a4-container mx-auto bg-white my-10 shadow-2xl overflow-hidden flex flex-col md:flex-row w-full max-w-[210mm] min-h-[297mm] relative bg-white">
+<!-- Left Column (30%) - Profile & Identity -->
+<aside class="w-full md:w-[80mm] bg-surface-container-low border-r-[0.5pt] border-primary p-8 md:p-[12mm] flex flex-col gap-stack-lg">
+<!-- Profile Info -->
+<section class="flex flex-col items-start gap-stack-sm">
+<div class="w-full aspect-[0.72] overflow-hidden grayscale">
+<img alt="Mathis Beaubrun" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7mv7Quz742vqqnkJDnaNclFfuD4zeO4Yx-Wnq87_DbAT6ZlgCOml23_A0XpvRJZUjVKoR8_dcT2hq4p9VJRJpJd0OAcdTS2en3FI4IdkLTdH748BFle6R1L_6fiNix3avM-dkDJ54Z7LiOcIs-tFZqn8Bokf6NbOXpczZ8IwWXVFrsghgdcYb96aHX6MeD-ie2vgHY8QOZrvCDWytRXPvOKHT1OHJAghn_lpTXaK8HxIeR4LQfW0flRjKHbaq9i350KxMd__syL0"/>
+</div>
+<div class="mt-4">
+<h2 class="font-headline-md text-headline-md text-primary leading-tight">Graphic Designer</h2>
+<p class="font-label-caps text-label-caps text-secondary uppercase tracking-widest mt-1">Visual Communication</p>
+</div>
+</section>
+<!-- Contact Information -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="location_on">location_on</span>
+<span class="font-body-md text-body-md">Paris, France</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="mail">mail</span>
+<span class="font-body-md text-body-md break-all">mathis.beaubrun@gmail.com</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[18px]" data-icon="call">call</span>
+<span class="font-body-md text-body-md">06 71 83 04 56</span>
+</div>
+</section>
+<!-- Skills - Sidebar Implementation -->
+<section class="flex flex-col gap-stack-sm">
+<h3 class="font-label-caps text-label-caps text-primary border-b-[0.5pt] border-primary pb-2 uppercase">Skills</h3>
+<div class="flex flex-wrap gap-2 pt-2">
+<span class="px-3 py-1 border border-primary font-caption text-caption uppercase">Visual Identity</span>
+<span class="px-3 py-1 border border-primary font-caption text-caption uppercase">Branding</span>
+<span class="px-3 py-1 border border-primary font-caption text-caption uppercase">Typography</span>
+<span class="px-3 py-1 border border-primary font-caption text-caption uppercase">UX/UI</span>
+<span class="px-3 py-1 border border-primary font-caption text-caption uppercase">Figma</span>
+</div>
+</section>
+<!-- Software Tools -->
+<section class="flex flex-col gap-stack-sm">
+<h3 class="font-label-caps text-label-caps text-primary border-b-[0.5pt] border-primary pb-2 uppercase">Software</h3>
+<ul class="font-body-md text-body-md flex flex-col gap-2">
+<li class="flex justify-between items-center"><span>Adobe Creative Suite</span><span class="w-2 h-2 bg-primary"></span></li>
+<li class="flex justify-between items-center"><span>Blender</span><span class="w-2 h-2 bg-primary"></span></li>
+<li class="flex justify-between items-center"><span>ProtoPie</span><span class="w-2 h-2 bg-primary"></span></li>
+</ul>
+</section>
+<!-- Languages -->
+<section class="flex flex-col gap-stack-sm">
+<h3 class="font-label-caps text-label-caps text-primary border-b-[0.5pt] border-primary pb-2 uppercase">Languages</h3>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between">
+<span class="font-body-md text-body-md">French</span>
+<span class="font-caption text-caption text-secondary uppercase">Native</span>
+</div>
+<div class="flex justify-between">
+<span class="font-body-md text-body-md">English</span>
+<span class="font-caption text-caption text-secondary uppercase">Professional</span>
+</div>
+</div>
+</section>
+<!-- Interests -->
+<section class="flex flex-col gap-stack-sm mt-auto">
+<h3 class="font-label-caps text-label-caps text-primary border-b-[0.5pt] border-primary pb-2 uppercase">Interests</h3>
+<p class="font-caption text-caption leading-relaxed text-secondary italic">
+                    Graphic Arts, Motorsport (F1, WEC), Travel, Literature.
+                </p>
+</section>
+</aside>
+<!-- Right Column (70%) - Core Experience -->
+<div class="flex-1 p-8 md:p-[12mm] bg-white flex flex-col gap-stack-lg">
+<!-- Professional Summary -->
+<section>
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest mb-4">Profile</h3>
+<p class="font-body-lg text-body-lg text-on-background max-w-[130mm]">
+                    Graphic Design student at ECV with international experience. Specialized in visual identity, editorial, and web design for public institutions and luxury brands. Committed to structural rigor and typographic excellence.
+                </p>
+</section>
+<!-- Experience Section -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest border-b-[0.5pt] border-primary pb-2">Professional Experience</h3>
+<!-- Experience Item 1 -->
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">2026</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">CNFPT</h4>
+<p class="font-label-caps text-label-caps text-secondary uppercase mb-2">Graphic Design Intern</p>
+<p class="font-body-md text-body-md text-secondary">Focused on visual identity systems and high-end editorial print production for public institutions. Maintaining brand consistency across large-scale communication assets.</p>
+</div>
+</article>
+<!-- Experience Item 2 -->
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">2025</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">Hoda Roche Communication</h4>
+<p class="font-label-caps text-label-caps text-secondary uppercase mb-2">Graphic Design Intern</p>
+<p class="font-body-md text-body-md text-secondary">Creative work for luxury accounts including Audemars Piguet, Messika, and Roland-Garros. Contributed to strategic website redesigns and visual content for international campaigns.</p>
+</div>
+</article>
+<!-- Experience Item 3 -->
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">2024—2025</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">Centre Anne Cali</h4>
+<p class="font-label-caps text-label-caps text-secondary uppercase mb-2">Wellness Practitioner</p>
+<p class="font-body-md text-body-md text-secondary">Developed professional communication and client relations skills within a premium wellness environment.</p>
+</div>
+</article>
+<!-- Experience Item 4 -->
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">2023</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">Agence Nathan Littera</h4>
+<p class="font-label-caps text-label-caps text-secondary uppercase mb-2">Interior Architecture Intern</p>
+<p class="font-body-md text-body-md text-secondary">Early immersion into spatial design and technical drafting, influencing current approach to grid-based visual systems.</p>
+</div>
+</article>
+</section>
+<!-- Education Section -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest border-b-[0.5pt] border-primary pb-2">Education</h3>
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">Current</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">ECV Creative Schools</h4>
+<p class="font-body-md text-body-md">Bachelor in Graphic Design (3rd Year). Focused on conceptual design and advanced typography.</p>
+</div>
+</article>
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">Exchange</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">Media University Berlin</h4>
+<p class="font-body-md text-body-md">Erasmus Programme. Immersion in Berlin's contemporary visual culture and European design methodologies.</p>
+</div>
+</article>
+<article class="grid grid-cols-12 gap-gutter-grid items-start">
+<div class="col-span-3 font-label-caps text-label-caps text-secondary pt-1">Baccalauréat</div>
+<div class="col-span-9">
+<h4 class="font-headline-md text-headline-md text-primary">French Baccalauréat</h4>
+<p class="font-body-md text-body-md">Honours Distinction.</p>
+</div>
+</article>
+</section>
+<!-- Featured Project -->
+<section class="flex flex-col gap-stack-md">
+<h3 class="font-label-caps text-label-caps text-primary uppercase tracking-widest border-b-[0.5pt] border-primary pb-2">Featured Project</h3>
+<article class="bg-surface-container p-6 border-l-4 border-primary">
+<h4 class="font-headline-md text-headline-md text-primary">Kommet Art Center</h4>
+<p class="font-label-caps text-label-caps text-secondary uppercase mb-3">Visitor Communication System</p>
+<p class="font-body-md text-body-md text-on-background">
+                        Developed an interactive information architecture and visual system for visitor engagement. Integrated physical signage with digital interaction touchpoints to enhance accessibility within the gallery space.
+                    </p>
+</article>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t-[0.5pt] border-primary mt-stack-xl no-print">
+<div class="flex justify-between items-center w-full px-4 md:px-[40mm] py-12 max-w-[1200px] mx-auto">
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary">MATHIS BEAUBRUN</span>
+<p class="font-caption text-caption text-secondary">© 2024 Mathis Beaubrun. Designed in the International Typographic Style.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-caption text-caption text-secondary hover:text-primary transition-colors underline uppercase tracking-widest" href="#">Portfolio</a>
+<a class="font-caption text-caption text-secondary hover:text-primary transition-colors uppercase tracking-widest" href="#">LinkedIn</a>
+<a class="font-caption text-caption text-secondary hover:text-primary transition-colors uppercase tracking-widest" href="#">Behance</a>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation Shell (Visible only on small screens) -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-surface border-t border-primary-container z-50 flex justify-around py-4 no-print">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span class="text-[10px] uppercase font-bold">Experience</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="translate">translate</span>
+<span class="text-[10px] uppercase">Education</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="computer">computer</span>
+<span class="text-[10px] uppercase">Software</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-secondary">
+<span class="material-symbols-outlined" data-icon="military_tech">military_tech</span>
+<span class="text-[10px] uppercase">Awards</span>
+</div>
+</div>
+</body></html>
